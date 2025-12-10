@@ -47,6 +47,3 @@ If you want to build it yourself:
 - **Language**: Swift 5.9+
 - **Frameworks**: SwiftUI, AppKit, WebKit (for GIF rendering)
 - **Platform**: macOS 14+ (Sonoma)
-
----
-*Created with ❤️ by Antigravity*
