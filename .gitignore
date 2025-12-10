@@ -1,0 +1,12 @@
+
+.DS_Store
+/.build
+/Packages
+/*.xcodeproj
+/*.xcworkspace
+/*.app
+/AppIcon.iconset
+/AppIcon.icns
+/icon_base.png
+/icon_flat.jpg
+/icon_square.jpg
