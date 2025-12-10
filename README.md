@@ -1,10 +1,10 @@
-# Pomo Duck 🦆
+# Pomo Duck
 
 A cute, pixel-art styled Pomodoro timer for macOS that lives in your menu bar.
 
 ![Pomo Duck Demo](Sources/Resources/readmd.gif)
 
-## Features 🌟
+## Features
 
 - **Always Ready**: Lives in your macOS Status Bar (Menu Bar) for quick access.
 - **Cute Companion**: Features a charming walking duck animation that walks when the timer is running!
@@ -13,7 +13,7 @@ A cute, pixel-art styled Pomodoro timer for macOS that lives in your menu bar.
 - **Unobtrusive**: Appears as a floating widget that stays on top when you need it, and hides away when you don't.
 - **Native & Lightweight**: Built with SwiftUI and AppKit, optimized for macOS.
 
-## Installation 📦
+## Installation
 
 1. Download the `Pomo Duck.app`.
 2. Drag it into your **Applications** folder.
@@ -21,12 +21,12 @@ A cute, pixel-art styled Pomodoro timer for macOS that lives in your menu bar.
 4. Look for the **White Duck Icon** in your menu bar (top right of screen).
     - _Note: The app is hidden from the Dock to keep your workspace clean._
 
-## How to Use 🎮
+## How to Use
 
 - **Show/Hide Timer**: **Left-click** the duck icon in the status bar.
 - **Quit App**: **Right-click** the duck icon in the status bar and select "Quit Pomo Duck".
 
-## Building from Source 🛠️
+## Building from Source
 
 If you want to build it yourself:
 
@@ -42,7 +42,7 @@ If you want to build it yourself:
    ```
 3. The built application will be at `Pomo Duck.app` in the project folder.
 
-## Tech Stack 💻
+## Tech Stack
 
 - **Language**: Swift 5.9+
 - **Frameworks**: SwiftUI, AppKit, WebKit (for GIF rendering)
